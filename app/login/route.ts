@@ -1,9 +1,9 @@
 import { getSignInUrl } from "@workos-inc/authkit-nextjs";
 import { redirect } from "next/navigation";
-import { isWorkOSConfigured } from "@/lib/auth-utils";
+import { isWorkOSEnabled } from "@/lib/auth/client";
 
 export const GET = async () => {
-  if (!isWorkOSConfigured()) {
+  if (!isWorkOSEnabled()) {
     // If WorkOS is not configured, redirect to home page
     return redirect("/");
   }
