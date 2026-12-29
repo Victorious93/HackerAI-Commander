@@ -100,10 +100,10 @@ importers:
         version: 3.1137.0
       '@convex-dev/aggregate':
         specifier: ^0.2.2
-        version: 0.2.2(convex@1.46.0(react@19.2.8))
+        version: 0.2.2(convex@1.48.0(react@19.2.8))
       '@convex-dev/workos':
         specifier: ^0.0.3
-        version: 0.0.3(convex@1.46.0(react@19.2.8))(react@19.2.8)
+        version: 0.0.3(convex@1.48.0(react@19.2.8))(react@19.2.8)
       '@dnd-kit/core':
         specifier: 6.3.1
         version: 6.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -115,7 +115,7 @@ importers:
         version: 0.0.20
       '@langchain/community':
         specifier: ^1.1.29
-        version: 1.1.29(f7292f69ff215ed1d00fba3c0f8237c8)
+        version: 1.1.29(5d1f4561e3977cae483f41db0968ec29)
       '@legendapp/list':
         specifier: 3.4.0
         version: 3.4.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -237,8 +237,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       convex:
-        specifier: 1.46.0
-        version: 1.46.0(react@19.2.8)
+        specifier: 1.48.0
+        version: 1.48.0(react@19.2.8)
       date-fns:
         specifier: 4.4.0
         version: 4.4.0
@@ -509,8 +509,8 @@ importers:
         specifier: ^5.7.0
         version: 5.7.0
       convex:
-        specifier: 1.42.0
-        version: 1.42.0(react@19.2.8)
+        specifier: 1.48.0
+        version: 1.48.0(react@19.2.8)
       ws:
         specifier: ^8.21.0
         version: 8.21.0
@@ -5045,27 +5045,8 @@ packages:
     resolution: {integrity: sha512-rcQ1bsQO9799wq24uE5AM2tAILy4gXGIK/njFWcVQkGNZ96edlpY+A7bjwvzjYvLDyzmG1MmMLZhpcsb+klNMQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  convex@1.42.0:
-    resolution: {integrity: sha512-KS1U+YkE7N7jDfucPW28iNehnb9/N5n9RJmdAFNdPIHTeNpbLKNqk1pJHp4ajHyMBAhGmri8Z4S1lc1LjliZWQ==}
-    engines: {node: '>=18.0.0', npm: '>=7.0.0'}
-    hasBin: true
-    peerDependencies:
-      '@auth0/auth0-react': ^2.0.1
-      '@clerk/clerk-react': ^4.12.8 || ^5.0.0
-      '@clerk/react': ^6.4.3
-      react: ^18.0.0 || ^19.0.0-0 || ^19.0.0
-    peerDependenciesMeta:
-      '@auth0/auth0-react':
-        optional: true
-      '@clerk/clerk-react':
-        optional: true
-      '@clerk/react':
-        optional: true
-      react:
-        optional: true
-
-  convex@1.46.0:
-    resolution: {integrity: sha512-dhBwDQTZDOhi5SUGAX17EWNehCdNq6/UFrSL0eLZuGfMkdsQbCVWVRZCzbZ5CF+/pgvoGxtApbEoTSipqL4JTw==}
+  convex@1.48.0:
+    resolution: {integrity: sha512-M9jEgTvCN8ziP/VgQQUH+j0ijM7g+NmQd8tFlvETK8/HMC/aaqHZwcu4hBO30X5DV2VIyYK4mOoLQGIb1766ew==}
     engines: {node: '>=20.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -9398,14 +9379,14 @@ snapshots:
     dependencies:
       '@bufbuild/protobuf': 2.14.1
 
-  '@convex-dev/aggregate@0.2.2(convex@1.46.0(react@19.2.8))':
+  '@convex-dev/aggregate@0.2.2(convex@1.48.0(react@19.2.8))':
     dependencies:
-      convex: 1.46.0(react@19.2.8)
+      convex: 1.48.0(react@19.2.8)
 
-  '@convex-dev/workos@0.0.3(convex@1.46.0(react@19.2.8))(react@19.2.8)':
+  '@convex-dev/workos@0.0.3(convex@1.48.0(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@workos-inc/authkit-react': 0.16.1(react@19.2.8)
-      convex: 1.46.0(react@19.2.8)
+      convex: 1.48.0(react@19.2.8)
       react: 19.2.8
 
   '@cspotcode/source-map-support@0.8.1':
@@ -10372,7 +10353,7 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/community@1.1.29(f7292f69ff215ed1d00fba3c0f8237c8)':
+  '@langchain/community@1.1.29(5d1f4561e3977cae483f41db0968ec29)':
     dependencies:
       '@browserbasehq/stagehand': 1.14.0(@playwright/test@1.63.0)(deepmerge@4.3.1)(dotenv@17.4.2)(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.83)(@smithy/signature-v4@5.6.12)(ws@8.21.3)(zod@4.6.5))(zod@4.6.5)
       '@ibm-cloud/watsonx-ai': 1.6.12
@@ -10399,7 +10380,7 @@ snapshots:
       '@smithy/util-utf8': 4.2.2
       '@upstash/ratelimit': 2.1.0(@upstash/redis@1.39.0)
       '@upstash/redis': 1.39.0
-      convex: 1.46.0(react@19.2.8)
+      convex: 1.48.0(react@19.2.8)
       d3-dsv: 3.0.1
       fast-xml-parser: 5.7.1
       google-auth-library: 10.5.0
@@ -13118,18 +13099,7 @@ snapshots:
 
   convert-to-spaces@2.0.1: {}
 
-  convex@1.42.0(react@19.2.8):
-    dependencies:
-      esbuild: 0.27.0
-      prettier: 3.9.6
-      ws: 8.21.0
-    optionalDependencies:
-      react: 19.2.8
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-
-  convex@1.46.0(react@19.2.8):
+  convex@1.48.0(react@19.2.8):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.6
