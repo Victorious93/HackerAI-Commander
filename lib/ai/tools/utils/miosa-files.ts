@@ -123,6 +123,9 @@ export function createMiosaFiles(
     write: (
       path: string,
       content: string | Buffer | ArrayBuffer,
+      // Accepts E2B's write options so callers can pass one argument list to
+      // any sandbox; MIOSA writes as its own runtime user, so they are unused.
+      _opts?: { user?: string },
     ): Promise<void> =>
       transfer(async (stage) => {
         await trackMiosaFileOperation("upload_stage", () =>
