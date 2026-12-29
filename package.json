@@ -214,7 +214,7 @@
       "vite": "7.3.2",
       "tar@<7.5.24": "7.5.24",
       "@isaacs/brace-expansion": "5.0.1",
-      "brace-expansion@<5.0.9": "5.0.9",
+      "brace-expansion@<5.1.6": "5.1.6",
       "picomatch@<2.3.2": "2.3.2",
       "picomatch@>=3.0.0 <4.0.4": "4.0.4",
       "diff@>=4.0.0 <4.0.4": "4.0.4",
@@ -256,7 +256,7 @@
       "valibot@<=1.4.1": "1.4.2",
       "body-parser@>=2.0.0 <2.4.0": "2.4.0",
       "engine.io@>=4.1.0 <6.6.7": "6.6.7",
-      "shell-quote@<=1.8.4": "1.9.0",
+      "shell-quote@<1.12.1": "1.12.1",
       "form-data@>=4.0.0 <4.0.6": "4.0.6",
       "@babel/core@<7.29.6": "7.29.6",
       "@opentelemetry/core@<2.8.0": "2.8.0",
@@ -264,15 +264,20 @@
       "socket.io-parser@>=4.0.0 <4.2.7": "4.2.7",
       "undici@>=8.0.0 <8.9.0": "8.9.0",
       "e2b>undici8": "npm:undici@8.9.0",
-      "sharp@<0.35.4": "0.35.4",
+      "sharp@<0.35.6": "0.35.6",
       "hono@<4.13.28": "4.13.28",
       "undici@>=7.0.0 <7.29.1": "7.29.1",
+      "cross-spawn@>=7.0.0 <7.1.2": "7.1.2",
+      "source-map-js@<1.2.4": "1.2.4",
+      "es-toolkit@<1.53.2": "1.53.2",
+      "semver@>=6.0.0 <6.3.2": "6.3.2",
+      "semver@>=7.0.0 <7.8.6": "7.8.6",
       "effect@>=3.0.0 <3.22.6": "3.22.6",
       "proxy-addr@<2.0.8": "2.0.8",
       "baseline-browser-mapping@<2.11.23": "2.11.23"
     },
     "patchedDependencies": {
-      "brace-expansion@5.0.9": "patches/brace-expansion@5.0.9.patch",
+      "brace-expansion@5.1.6": "patches/brace-expansion@5.1.6.patch",
       "@workos-inc/authkit-nextjs@4.3.2": "patches/@workos-inc__authkit-nextjs@4.3.2.patch"
     }
   }
