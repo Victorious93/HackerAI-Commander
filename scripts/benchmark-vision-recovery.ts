@@ -10,7 +10,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { parse } from "dotenv";
-import { getSharp } from "next/dist/server/image-optimizer";
+import { getSharp } from "next/dist/server/image-optimizer/transform";
 import type { UIMessage } from "ai";
 
 /** Requires one exact CASE|CODE row per fixture, in order, without extra output. */
