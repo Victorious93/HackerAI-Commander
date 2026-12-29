@@ -1,4 +1,6 @@
-jest.mock("next/dist/server/image-optimizer", () => ({ getSharp: jest.fn() }));
+jest.mock("next/dist/server/image-optimizer/transform", () => ({
+  getSharp: jest.fn(),
+}));
 
 import { scoreVisionAnswer } from "../benchmark-vision-recovery";
 
